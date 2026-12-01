@@ -1,0 +1,531 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		928CBC1B1E2049728892EF57 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45AFD8A9C4F24F5799D8FBB0 /* AppConstants.swift */; };
+		3477C56D51624B6DA4172AB9 /* MenuItemConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76037A5244BD4CBCB9CFE99E /* MenuItemConfig.swift */; };
+		1878593025414AAB85A8B205 /* TemplateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F38FF1DCA1245589CB5EA47 /* TemplateModel.swift */; };
+		7B29D597ABF74C7DAE5841AC /* QuickAccessModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67388AA518A54BE2B6062FBC /* QuickAccessModel.swift */; };
+		1B8775E029AE4A28B871F7F1 /* ConfigStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5F679F6CD74B5CA366B7BC /* ConfigStorage.swift */; };
+		58C9FB099F11403889E7830E /* TemplateStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E14688F5AA04960B365522E /* TemplateStorage.swift */; };
+		690161AFD7664B93B7A36986 /* ClipboardHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9545140EB3234CFCB19009B3 /* ClipboardHelper.swift */; };
+		92EEF81E86FB482E81DC1CD3 /* AppDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3823C308FB104F2FB971452F /* AppDiscovery.swift */; };
+		15E914B1D0844EA296874021 /* ShellHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = D52FC6A664994C7A877DA334 /* ShellHelper.swift */; };
+		63A8E417067946879CEB01BB /* ActionExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EB8D5E210A84BAE9A1945B3 /* ActionExecutor.swift */; };
+		039769E9BF414C179B27EB41 /* iRightMouseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75A60FC60204DDDAD30AF29 /* iRightMouseApp.swift */; };
+		B3CF982D973744A899F0C288 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012503E05A504683BFE530C6 /* AppDelegate.swift */; };
+		F745AD7738AC41ED8FBEC428 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2783FC14C8F54C45923164CD /* SettingsViewModel.swift */; };
+		456AE9D05CFC43B885587205 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF7F6B180D82463ABB56C5FA /* SettingsView.swift */; };
+		8FE45A98BA3D40F881D871EC /* MenuItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D2C2DCFF92B4FB88E4D6E81 /* MenuItemsView.swift */; };
+		5092A4C653A24635995611A0 /* TemplatesManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F2737B9E05D4832A736B265 /* TemplatesManagerView.swift */; };
+		2654CF2428E6413A97A9BD16 /* QuickAccessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D1E296DAFAB4C6583071466 /* QuickAccessView.swift */; };
+		2E3E981CAE13464E856F64E5 /* PermissionGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B588BDB9D6F4E51B2856A5C /* PermissionGuideView.swift */; };
+		0EC3A35F753449EAA5DF8FAC /* FinderSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B95F3E3984A34412A115F6D3 /* FinderSync.swift */; };
+		F18CD37A9C1344D290D73AC0 /* ActionExecutorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60F0395822814494AFF88501 /* ActionExecutorTests.swift */; };
+		95895506DFE64139A505F62B /* ConfigStorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE51A440C324919B342CF56 /* ConfigStorageTests.swift */; };
+		D83D49DAF26D4A21AF6F5B18 /* TemplateStorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008CBA2612EF412F9770921C /* TemplateStorageTests.swift */; };
+		6EC1C14C19B1427D936C455F /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A045AD0CE740D98D544127 /* Package.swift */; };
+		ECC4B6AFA8F54FD982052E1C /* iRightMouseCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 529D759E23714361B31DDC9F /* iRightMouseCore.framework */; };
+		0E654954F4304D8AA7448BE0 /* iRightMouseCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 529D759E23714361B31DDC9F /* iRightMouseCore.framework */; };
+		586B283ABFCA44E2B325E15C /* iRightMouseCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 529D759E23714361B31DDC9F /* iRightMouseCore.framework */; };
+		6FDE60D279EA4172AD12CBB4 /* iRightMouseExtension.appex in PlugIns */ = {isa = PBXBuildFile; fileRef = 9374D400E5AC44F2B51A52D5 /* iRightMouseExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3E72BEEB8EFC4062A37D8132 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2409175D71C4EB1A4F4BD42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 937C5139BF044C3D863E71FB;
+			remoteInfo = iRightMouseCore;
+		};
+		E8A0B33A77F14E869DEEABC6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2409175D71C4EB1A4F4BD42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 937C5139BF044C3D863E71FB;
+			remoteInfo = iRightMouseCore;
+		};
+		0EBA495DE35547FBAA59B569 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2409175D71C4EB1A4F4BD42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 937C5139BF044C3D863E71FB;
+			remoteInfo = iRightMouseCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		529D759E23714361B31DDC9F /* iRightMouseCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = iRightMouseCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA372D8C9BB3451F8A29DD7D /* iRightMouse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iRightMouse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9374D400E5AC44F2B51A52D5 /* iRightMouseExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = iRightMouseExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F8F712C760C467DB6170ABF /* iRightMouseCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iRightMouseCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		45AFD8A9C4F24F5799D8FBB0 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Constants/AppConstants.swift"; sourceTree = "<group>"; };
+		76037A5244BD4CBCB9CFE99E /* MenuItemConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Models/MenuItemConfig.swift"; sourceTree = "<group>"; };
+		2F38FF1DCA1245589CB5EA47 /* TemplateModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Models/TemplateModel.swift"; sourceTree = "<group>"; };
+		67388AA518A54BE2B6062FBC /* QuickAccessModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Models/QuickAccessModel.swift"; sourceTree = "<group>"; };
+		2A5F679F6CD74B5CA366B7BC /* ConfigStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Storage/ConfigStorage.swift"; sourceTree = "<group>"; };
+		3E14688F5AA04960B365522E /* TemplateStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Storage/TemplateStorage.swift"; sourceTree = "<group>"; };
+		9545140EB3234CFCB19009B3 /* ClipboardHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Utils/ClipboardHelper.swift"; sourceTree = "<group>"; };
+		3823C308FB104F2FB971452F /* AppDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Utils/AppDiscovery.swift"; sourceTree = "<group>"; };
+		D52FC6A664994C7A877DA334 /* ShellHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Utils/ShellHelper.swift"; sourceTree = "<group>"; };
+		9EB8D5E210A84BAE9A1945B3 /* ActionExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/iRightMouseCore/Actions/ActionExecutor.swift"; sourceTree = "<group>"; };
+		B75A60FC60204DDDAD30AF29 /* iRightMouseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/App/iRightMouseApp.swift"; sourceTree = "<group>"; };
+		012503E05A504683BFE530C6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/App/AppDelegate.swift"; sourceTree = "<group>"; };
+		2783FC14C8F54C45923164CD /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/ViewModels/SettingsViewModel.swift"; sourceTree = "<group>"; };
+		EF7F6B180D82463ABB56C5FA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/Views/SettingsView.swift"; sourceTree = "<group>"; };
+		3D2C2DCFF92B4FB88E4D6E81 /* MenuItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/Views/MenuItemsView.swift"; sourceTree = "<group>"; };
+		4F2737B9E05D4832A736B265 /* TemplatesManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/Views/TemplatesManagerView.swift"; sourceTree = "<group>"; };
+		2D1E296DAFAB4C6583071466 /* QuickAccessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/Views/QuickAccessView.swift"; sourceTree = "<group>"; };
+		5B588BDB9D6F4E51B2856A5C /* PermissionGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseApp/Views/PermissionGuideView.swift"; sourceTree = "<group>"; };
+		403C421C69EE4D1E956111FD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iRightMouseApp/Info.plist"; sourceTree = "<group>"; };
+		414CA4BE18204ABB966FF6B4 /* iRightMouseApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iRightMouseApp/iRightMouseApp.entitlements"; sourceTree = "<group>"; };
+		B95F3E3984A34412A115F6D3 /* FinderSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "iRightMouseExtension/FinderSync.swift"; sourceTree = "<group>"; };
+		D98E2385BDF246F39FFE9B5E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iRightMouseExtension/Info.plist"; sourceTree = "<group>"; };
+		3ECDEA6E8C614732BD63F9CB /* iRightMouseExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iRightMouseExtension/iRightMouseExtension.entitlements"; sourceTree = "<group>"; };
+		60F0395822814494AFF88501 /* ActionExecutorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/iRightMouseCoreTests/ActionExecutorTests.swift"; sourceTree = "<group>"; };
+		7BE51A440C324919B342CF56 /* ConfigStorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/iRightMouseCoreTests/ConfigStorageTests.swift"; sourceTree = "<group>"; };
+		008CBA2612EF412F9770921C /* TemplateStorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Tests/iRightMouseCoreTests/TemplateStorageTests.swift"; sourceTree = "<group>"; };
+		03A045AD0CE740D98D544127 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Package.swift"; sourceTree = "<group>"; };
+		A9F442C6F81246658D8642C5 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "README.md"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7311FAAB468A434584C2FAB9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECC4B6AFA8F54FD982052E1C /* iRightMouseCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4BCEAE7099DF44C29FCB21DE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E654954F4304D8AA7448BE0 /* iRightMouseCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		071B96A475DD4E71AB5C16B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				586B283ABFCA44E2B325E15C /* iRightMouseCore.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4ED6F6C39B5A4C5E8DAB1667 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6FDE60D279EA4172AD12CBB4 /* iRightMouseExtension.appex in PlugIns */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXGroup section */
+		DAC70BC62C824AD5AF109263 = {
+			isa = PBXGroup;
+			children = (
+				C4C37E98AA194F5B8D5DE47C /* iRightMouseApp */,
+				C3B2B0C5C6F946F1A7974B66 /* Sources/iRightMouseCore */,
+				3E061F11F9824C2AB2720E41 /* iRightMouseExtension */,
+				4B735F7D9EE84AC9B35B659E /* Tests */,
+				03A045AD0CE740D98D544127 /* Package.swift */,
+				A9F442C6F81246658D8642C5 /* README.md */,
+				B151B94EBD854642B42950E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B151B94EBD854642B42950E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				529D759E23714361B31DDC9F /* iRightMouseCore.framework */,
+				BA372D8C9BB3451F8A29DD7D /* iRightMouse.app */,
+				9374D400E5AC44F2B51A52D5 /* iRightMouseExtension.appex */,
+				1F8F712C760C467DB6170ABF /* iRightMouseCoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C4C37E98AA194F5B8D5DE47C /* iRightMouseApp */ = {
+			isa = PBXGroup;
+			children = (
+				B75A60FC60204DDDAD30AF29 /* iRightMouseApp.swift */,
+				012503E05A504683BFE530C6 /* AppDelegate.swift */,
+				2783FC14C8F54C45923164CD /* SettingsViewModel.swift */,
+				EF7F6B180D82463ABB56C5FA /* SettingsView.swift */,
+				3D2C2DCFF92B4FB88E4D6E81 /* MenuItemsView.swift */,
+				4F2737B9E05D4832A736B265 /* TemplatesManagerView.swift */,
+				2D1E296DAFAB4C6583071466 /* QuickAccessView.swift */,
+				5B588BDB9D6F4E51B2856A5C /* PermissionGuideView.swift */,
+				403C421C69EE4D1E956111FD /* Info.plist */,
+				414CA4BE18204ABB966FF6B4 /* iRightMouseApp.entitlements */,
+			);
+			name = iRightMouseApp;
+			sourceTree = "<group>";
+		};
+		C3B2B0C5C6F946F1A7974B66 /* iRightMouseCore */ = {
+			isa = PBXGroup;
+			children = (
+				45AFD8A9C4F24F5799D8FBB0 /* AppConstants.swift */,
+				76037A5244BD4CBCB9CFE99E /* MenuItemConfig.swift */,
+				2F38FF1DCA1245589CB5EA47 /* TemplateModel.swift */,
+				67388AA518A54BE2B6062FBC /* QuickAccessModel.swift */,
+				2A5F679F6CD74B5CA366B7BC /* ConfigStorage.swift */,
+				3E14688F5AA04960B365522E /* TemplateStorage.swift */,
+				9545140EB3234CFCB19009B3 /* ClipboardHelper.swift */,
+				3823C308FB104F2FB971452F /* AppDiscovery.swift */,
+				D52FC6A664994C7A877DA334 /* ShellHelper.swift */,
+				9EB8D5E210A84BAE9A1945B3 /* ActionExecutor.swift */,
+			);
+			name = iRightMouseCore;
+			sourceTree = "<group>";
+		};
+		3E061F11F9824C2AB2720E41 /* iRightMouseExtension */ = {
+			isa = PBXGroup;
+			children = (
+				B95F3E3984A34412A115F6D3 /* FinderSync.swift */,
+				D98E2385BDF246F39FFE9B5E /* Info.plist */,
+				3ECDEA6E8C614732BD63F9CB /* iRightMouseExtension.entitlements */,
+			);
+			name = iRightMouseExtension;
+			sourceTree = "<group>";
+		};
+		4B735F7D9EE84AC9B35B659E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				60F0395822814494AFF88501 /* ActionExecutorTests.swift */,
+				7BE51A440C324919B342CF56 /* ConfigStorageTests.swift */,
+				008CBA2612EF412F9770921C /* TemplateStorageTests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37EE6990D8F94CF3B3DCCF51 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				928CBC1B1E2049728892EF57 /* AppConstants.swift in Sources */,
+				3477C56D51624B6DA4172AB9 /* MenuItemConfig.swift in Sources */,
+				1878593025414AAB85A8B205 /* TemplateModel.swift in Sources */,
+				7B29D597ABF74C7DAE5841AC /* QuickAccessModel.swift in Sources */,
+				1B8775E029AE4A28B871F7F1 /* ConfigStorage.swift in Sources */,
+				58C9FB099F11403889E7830E /* TemplateStorage.swift in Sources */,
+				690161AFD7664B93B7A36986 /* ClipboardHelper.swift in Sources */,
+				92EEF81E86FB482E81DC1CD3 /* AppDiscovery.swift in Sources */,
+				15E914B1D0844EA296874021 /* ShellHelper.swift in Sources */,
+				63A8E417067946879CEB01BB /* ActionExecutor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1975BA1B2E0340CF933271E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				039769E9BF414C179B27EB41 /* iRightMouseApp.swift in Sources */,
+				B3CF982D973744A899F0C288 /* AppDelegate.swift in Sources */,
+				F745AD7738AC41ED8FBEC428 /* SettingsViewModel.swift in Sources */,
+				456AE9D05CFC43B885587205 /* SettingsView.swift in Sources */,
+				8FE45A98BA3D40F881D871EC /* MenuItemsView.swift in Sources */,
+				5092A4C653A24635995611A0 /* TemplatesManagerView.swift in Sources */,
+				2654CF2428E6413A97A9BD16 /* QuickAccessView.swift in Sources */,
+				2E3E981CAE13464E856F64E5 /* PermissionGuideView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E659EBC10E0D4B3797CCA5CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EC3A35F753449EAA5DF8FAC /* FinderSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D07EA287250349C09FA5965B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F18CD37A9C1344D290D73AC0 /* ActionExecutorTests.swift in Sources */,
+				95895506DFE64139A505F62B /* ConfigStorageTests.swift in Sources */,
+				D83D49DAF26D4A21AF6F5B18 /* TemplateStorageTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7F692E715C61403C96603DBD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 937C5139BF044C3D863E71FB /* iRightMouseCore */;
+			targetProxy = 3E72BEEB8EFC4062A37D8132 /* PBXContainerItemProxy */;
+		};
+		B87DA855076943C79C1BA1DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 937C5139BF044C3D863E71FB /* iRightMouseCore */;
+			targetProxy = E8A0B33A77F14E869DEEABC6 /* PBXContainerItemProxy */;
+		};
+		C0E8BB4F6D044282A54D100B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 937C5139BF044C3D863E71FB /* iRightMouseCore */;
+			targetProxy = 0EBA495DE35547FBAA59B569 /* PBXContainerItemProxy */;
+		};
+		C7F21973A2AF4FB994109300 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F2409175D71C4EB1A4F4BD42 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F0E046B6C22D4F2786441C8A;
+			remoteInfo = iRightMouseExtension;
+		};
+		5F2D8620769246DFBB6E512B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F0E046B6C22D4F2786441C8A /* iRightMouseExtension */;
+			targetProxy = C7F21973A2AF4FB994109300 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXNativeTarget section */
+		937C5139BF044C3D863E71FB /* iRightMouseCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9085DB77BE4446587F9B328 /* Build configuration list for PBXNativeTarget "iRightMouseCore" */;
+			buildPhases = (
+				37EE6990D8F94CF3B3DCCF51 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iRightMouseCore;
+			productName = iRightMouseCore;
+			productReference = 529D759E23714361B31DDC9F /* iRightMouseCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D286EB279A2C4D3F944FD19B /* iRightMouseApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 86952528E38A43B3B9E1F37D /* Build configuration list for PBXNativeTarget "iRightMouseApp" */;
+			buildPhases = (
+				1975BA1B2E0340CF933271E0 /* Sources */,
+				7311FAAB468A434584C2FAB9 /* Frameworks */,
+				4ED6F6C39B5A4C5E8DAB1667 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7F692E715C61403C96603DBD /* PBXTargetDependency */,
+				5F2D8620769246DFBB6E512B /* PBXTargetDependency */,
+			);
+			name = iRightMouseApp;
+			productName = iRightMouseApp;
+			productReference = BA372D8C9BB3451F8A29DD7D /* iRightMouse.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F0E046B6C22D4F2786441C8A /* iRightMouseExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0CF9E5A06D164314B61BDF1D /* Build configuration list for PBXNativeTarget "iRightMouseExtension" */;
+			buildPhases = (
+				E659EBC10E0D4B3797CCA5CF /* Sources */,
+				4BCEAE7099DF44C29FCB21DE /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B87DA855076943C79C1BA1DD /* PBXTargetDependency */,
+			);
+			name = iRightMouseExtension;
+			productName = iRightMouseExtension;
+			productReference = 9374D400E5AC44F2B51A52D5 /* iRightMouseExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F2409175D71C4EB1A4F4BD42 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 0322DBF4327F40DA8CC5254E /* Build configuration list for PBXProject "iRightMouse" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				zh_CN,
+			);
+			mainGroup = DAC70BC62C824AD5AF109263;
+			productRefGroup = B151B94EBD854642B42950E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				937C5139BF044C3D863E71FB /* iRightMouseCore */,
+				D286EB279A2C4D3F944FD19B /* iRightMouseApp */,
+				F0E046B6C22D4F2786441C8A /* iRightMouseExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		D08F81FDAAB540108E032D2B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		0115C06C44094AFA85885B72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2DEA176F036C42E9BB88B962 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouseCore;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5F45FDD516F24A18A4CFC926 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouseCore;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2F4E3016982A4929A6C3C680 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = iRightMouseApp/iRightMouseApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = iRightMouseApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouse;
+				PRODUCT_NAME = iRightMouse;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E2B2FF30F0E24AEE95411ED7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = iRightMouseApp/iRightMouseApp.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = iRightMouseApp/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouse;
+				PRODUCT_NAME = iRightMouse;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		499B3DD6CC7345F0BAA6CC92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = iRightMouseExtension/iRightMouseExtension.entitlements;
+				INFOPLIST_FILE = iRightMouseExtension/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouse.FinderSync;
+				PRODUCT_NAME = iRightMouseExtension;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		84096AA2BD6F49839813E67F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = iRightMouseExtension/iRightMouseExtension.entitlements;
+				INFOPLIST_FILE = iRightMouseExtension/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.york.iRightMouse.FinderSync;
+				PRODUCT_NAME = iRightMouseExtension;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0322DBF4327F40DA8CC5254E /* Build configuration list for PBXProject "iRightMouse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D08F81FDAAB540108E032D2B /* Debug */,
+				0115C06C44094AFA85885B72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D9085DB77BE4446587F9B328 /* Build configuration list for PBXNativeTarget "iRightMouseCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DEA176F036C42E9BB88B962 /* Debug */,
+				5F45FDD516F24A18A4CFC926 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		86952528E38A43B3B9E1F37D /* Build configuration list for PBXNativeTarget "iRightMouseApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F4E3016982A4929A6C3C680 /* Debug */,
+				E2B2FF30F0E24AEE95411ED7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0CF9E5A06D164314B61BDF1D /* Build configuration list for PBXNativeTarget "iRightMouseExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				499B3DD6CC7345F0BAA6CC92 /* Debug */,
+				84096AA2BD6F49839813E67F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = F2409175D71C4EB1A4F4BD42 /* Project object */;
+}
